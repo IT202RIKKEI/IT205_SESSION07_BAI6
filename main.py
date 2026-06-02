@@ -57,3 +57,53 @@ Nhập lựa chọn của bạn (1-4): """))
 
     except ValueError:
         print("Lựa chọn không hợp lệ, vui lòng nhập số từ 1-4!")
+        
+# 1. Phân tích Input/Output
+
+# Input:
+# - Dữ liệu gốc là một chuỗi str:
+#   "   nGuyen vaN aN  ;  2004   "
+# - Chuỗi gồm 2 phần, ngăn cách bởi dấu ;
+#   + Họ và tên thành viên
+#   + Năm sinh
+
+# Output:
+# - Chức năng 1: Hiển thị chuỗi dữ liệu gốc.
+# - Chức năng 2: Hiển thị họ tên đã chuẩn hóa và tuổi.
+# - Chức năng 3: Tạo thẻ thành viên mới gồm:
+#   + Họ và tên
+#   + Mã ID
+#   + Email
+# - Chức năng 4: Thoát chương trình.
+
+# 2. Đề xuất giải pháp
+
+# - Dùng strip() để xóa khoảng trắng thừa đầu và cuối chuỗi.
+# - Dùng split(";") để tách họ tên và năm sinh.
+# - Dùng title() để chuẩn hóa họ tên.
+# - Dùng int() để chuyển năm sinh sang số nguyên khi tính tuổi.
+# - Dùng split() để tách họ, tên đệm và tên chính.
+# - Dùng slicing [-2:] để lấy 2 số cuối của năm sinh.
+# - Dùng f-string để tạo email và mã ID.
+
+# 3. Thiết kế thuật toán
+
+# Bước 1: Khai báo chuỗi dữ liệu gốc.
+# Bước 2: Hiển thị menu gồm 4 chức năng.
+# Bước 3: Người dùng nhập lựa chọn.
+# Bước 4: Nếu chọn 1, in chuỗi dữ liệu gốc.
+# Bước 5: Nếu chọn 2:
+#   - Tách dữ liệu bằng dấu ;
+#   - Chuẩn hóa họ tên
+#   - Tính tuổi = 2026 - năm sinh
+#   - In kết quả.
+# Bước 6: Nếu chọn 3:
+#   - Tách họ tên thành từng phần
+#   - Lấy chữ cái đầu của họ
+#   - Lấy chữ cái đầu của tên đệm
+#   - Lấy tên chính
+#   - Tạo email dạng: nvan@company.com
+#   - Tạo mã ID dạng: AN04
+#   - In thẻ thành viên.
+# Bước 7: Nếu chọn 4, kết thúc chương trình.
+# Bước 8: Nếu nhập sai, báo lỗi và yêu cầu nhập lại.
